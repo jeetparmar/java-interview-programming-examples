@@ -1,0 +1,11 @@
+# Java Build Artifacts
+bin/
+*.class
+
+# Eclipse Files
+.project
+.classpath
+.settings/
+
+# OS Specific
+.DS_Store
